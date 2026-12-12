@@ -9,6 +9,10 @@ AI 에이전트가 한국어 데이터를 다루기 전에 거치는 **프라이
 
 **2026 오픈소스 개발자대회**(과학기술정보통신부 주최·NIPA 주관) 출품작 — 팀 **마스킹테이프** · Apache-2.0
 
+[![웹 데모에서 규칙 전용 모드로 상담 기록 한 단락을 돌린 화면. 왼쪽은 이름·주민등록번호·전화번호·이메일·주소·계좌번호가 라벨로 바뀐 결과, 오른쪽은 탐지된 6건과 확신도, 항목별 가림 토글](docs/images/web-demo.png)](https://maskingtape-lilac.vercel.app/demo)
+
+<sub>웹 데모 화면(규칙 전용, 라벨 방식). 예시 글의 이름·번호·메일은 지어낸 값이고 주민등록번호는 체크섬만 맞춘 가짜 번호다. 주소는 개인 주소가 아닌 공공건물 주소다.</sub>
+
 ## English Summary
 
 **maskingtape** is an Apache-2.0 Korean PII detection and anonymization toolkit. It provides
